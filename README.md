@@ -19,3 +19,4 @@ Folge bitte dem Standard-Gatekeeper-Flow von macOS:
 
 > [!TIP]
 > Falls macOS den Start verweigert: Gehe zu **Systemeinstellungen** → **Datenschutz & Sicherheit** und klicke unten bei der entsprechenden Meldung auf **„Trotzdem öffnen“**.
+<img width="967" height="734" alt="screenshot" src="https://github.com/user-attachments/assets/c5b431a0-d7d6-4f9d-ac39-5068c1c5955f" />
