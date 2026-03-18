@@ -1,26 +1,21 @@
-FCP-RenderSweep
-FCP-RenderSweep ist ein kompaktes Utility-Tool für Final Cut Pro-Nutzer, um Speicherplatz freizugeben. Die App löscht gezielt Renderdaten sowie optional Proxys und optimierte Medien aus FCP-Bundles, ohne die Originalmedien oder Projektdateien zu beschädigen.
+# FCP-RenderSweep
 
-🚀 Installation
-Lade die neueste .dmg-Datei unter Releases herunter.
+**FCP-RenderSweep** ist ein kompaktes Utility-Tool für macOS, um schnell Speicherplatz in Final Cut Pro Mediatheken freizugeben.
 
-Öffne die .dmg und ziehe FCP-RenderSweep in deinen Programme-Ordner.
+## ✨ Funktionen
+Die App löscht:
+* **Renderdaten:** Temporär erzeugte Dateien.
+* **Proxys:** Optional (wahlweise löschbar).
+* **Optimierte Medien:** Optional (wahlweise löschbar).
 
-🛡️ Erstmalige Ausführung (Gatekeeper)
-Da die App (falls nicht signiert) vom macOS-Sicherheitssystem blockiert werden kann, folge diesem Standard-Flow:
+---
 
-Rechtsklick auf die App im Programme-Ordner.
+## 🚀 Installation & Start
+Folge bitte dem Standard-Gatekeeper-Flow von macOS:
 
-Wähle „Öffnen“ aus dem Menü.
+1. **Installation:** Öffne die `.dmg` und ziehe die App in deinen **Programme-Ordner**.
+2. **Erster Start:** Mache einen **Rechtsklick** auf die App und wähle **„Öffnen“**.
+3. **Bestätigen:** Klicke im Dialogfenster erneut auf **„Öffnen“**.
 
-Bestätige den Dialog im folgenden Fenster erneut mit „Öffnen“.
-
-[!TIP]
-Falls die Option nicht erscheint: Gehe zu Systemeinstellungen → Datenschutz & Sicherheit und klicke im Bereich „Sicherheit“ auf „Trotzdem öffnen“.
-
-🛠️ Funktionen
-Renderdaten löschen: Entfernt temporäre Render-Files für maximale Platzersparnis.
-
-Proxy-Management: Optionale Entfernung von Proxy-Medien.
-
-Optimierte Medien: Bereinigung von ProRes-Transcodes.
+> [!TIP]
+> Falls macOS den Start verweigert: Gehe zu **Systemeinstellungen** → **Datenschutz & Sicherheit** und klicke unten bei der entsprechenden Meldung auf **„Trotzdem öffnen“**.
