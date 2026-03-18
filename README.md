@@ -1,6 +1,6 @@
-# FCP-RenderSweep
+# Nicos FCP-RenderSweep
 
-**FCP-RenderSweep** ist ein kompaktes Utility-Tool für macOS, um schnell Speicherplatz in Final Cut Pro Mediatheken freizugeben.
+**Nicos FCP-RenderSweep** ist ein kompaktes Utility-Tool für macOS, um schnell Speicherplatz in Final Cut Pro Mediatheken freizugeben.
 
 ## ✨ Funktionen
 Die App löscht:
