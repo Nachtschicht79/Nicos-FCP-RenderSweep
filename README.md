@@ -17,7 +17,6 @@ Folge bitte dem Standard-Gatekeeper-Flow von macOS:
 2. **Erster Start:** Mache einen **Rechtsklick** auf die App und wähle **„Öffnen“**.
 3. **Bestätigen:** Klicke im Dialogfenster erneut auf **„Öffnen“**.
 
-Übringens: Läuft nur auf Apple-Silicon-Macs
 
 > [!TIP]
 > Falls macOS den Start verweigert: Gehe zu **Systemeinstellungen** → **Datenschutz & Sicherheit** und klicke unten bei der entsprechenden Meldung auf **„Trotzdem öffnen“**.
