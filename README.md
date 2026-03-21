@@ -1,6 +1,6 @@
-# Nicos FCP-RenderSweep
+# Nicos FinalCutCleaner
 
-**Nicos FCP-RenderSweep** ist ein kompaktes Utility-Tool für macOS, um schnell Speicherplatz in Final Cut Pro Mediatheken freizugeben.
+**Nicos FinalCutCleaner** ist ein kompaktes Utility-Tool für macOS, um schnell Speicherplatz in Final Cut Pro Mediatheken freizugeben.
 
 ## ✨ Funktionen
 Die App löscht:
@@ -17,8 +17,7 @@ Folge bitte dem Standard-Gatekeeper-Flow von macOS:
 2. **Erster Start:** Mache einen **Rechtsklick** auf die App und wähle **„Öffnen“**.
 3. **Bestätigen:** Klicke im Dialogfenster erneut auf **„Öffnen“**.
 
-Sollte jetzt auch auf "Intel-Macs" laufen …
-
 > [!TIP]
 > Falls macOS den Start verweigert: Gehe zu **Systemeinstellungen** → **Datenschutz & Sicherheit** und klicke unten bei der entsprechenden Meldung auf **„Trotzdem öffnen“**.
-<img width="967" height="734" alt="screenshot" src="https://github.com/user-attachments/assets/c5b431a0-d7d6-4f9d-ac39-5068c1c5955f" />
+<img width="1257" height="708" alt="screen" src="https://github.com/user-attachments/assets/cf86b040-0ccd-40f9-a704-aa85f8ca23b3" />
+
